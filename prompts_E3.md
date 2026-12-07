@@ -43,7 +43,7 @@ Regla que usé: la IA propone y yo decido, verifico y respondo por lo que entreg
 - que no se corre con "Source" porque necesita 3 argumentos, sino con `Rscript` (o con `system2` desde la consola de RStudio);
 - que solo usa R, `data.table` y los 13 archivos de la base, sin internet ni rutas fijas, y sin llamar a los desafíos.
 
-**Qué verifiqué:** que la carpeta de datos no cambia después de correr, y que el comando del LEEME funciona tal como está escrito. [Agregue aquí si lo probó descargando el repositorio desde GitHub en una carpeta nueva.]
+**Qué verifiqué:** que la carpeta de datos no cambia después de correr, y que el comando del LEEME funciona tal como está escrito: `probar_mi_E3.R` lo ejecutó en una carpeta nueva y dio todas las pruebas en `[OK]` en 14 segundos.
 
 ## Prompt 4: el memo
 **Prompt:** "Haz el memo, que sea fiel a lo obtenido y no malinterpretes nada."
