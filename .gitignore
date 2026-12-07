@@ -1,0 +1,18 @@
+datos/
+base_E3/
+base_E3.zip
+*.zip
+salida*/
+# no subir datos del curso
+precios_*.csv
+maestro_emisores.csv
+carteras_*.csv
+tipo_cambio.csv
+eventos_corporativos.csv
+salidas_de_bolsa.csv
+tasas_mercado.csv
+bonos_fondo.csv
+tbill_3m.csv
+parametros_*.csv
+.Rhistory
+.RData
